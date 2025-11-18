@@ -1,0 +1,39 @@
+### Create a new identity
+POST http://localhost:8080/api/v1/identities
+Content-Type: application/json
+X-Correlation-Id: demo-123456789
+
+{
+  "firstName": "Mari",
+  "lastName": "Simpson",
+  "email": "mari@example.com"
+}
+
+### Get all identities
+GET http://localhost:8080/api/v1/identities
+X-Correlation-Id: demo-list-1
+
+
+### Get identity by ID
+# 1. First, copy an "id" value from the Create response above.
+# 2. Paste it in place of {{id}} below.
+GET http://localhost:8080/api/v1/identities/115a1816-ccfd-4ad3-b389-092c0fa53d5b
+X-Correlation-Id: demo-get-1
+
+
+### Update identity
+# Replace {{id}} with a real id from the Create response.
+PUT http://localhost:8080/api/v1/identities/c40a132e-99c1-4727-8d56-9c9fc7d30a44
+Content-Type: application/json
+X-Correlation-Id: demo-update-1
+
+{
+  "firstName": "Lapaluza",
+  "lastName": "Updated",
+  "email": "lapaluza.updated@example.com"
+}
+
+### Delete identity
+# Replace {{id}} with a real id from the Create response.
+DELETE http://localhost:8080/api/v1/identities/257ba7fa-f67c-4817-a10e-6af0233fdeafa8a06ebf
+X-Correlation-Id: demo-delete-1

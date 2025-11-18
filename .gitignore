@@ -1,0 +1,24 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+logs/
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.sw?
+
+# OS files
+.DS_Store
+
+# Node / frontend (if ever added)
+node_modules/
+dist/
+
+# Env / secrets
+.env
+.env.*

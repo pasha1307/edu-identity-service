@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/identitydb
+    username: pavelkrotov # or identity_user if you created that user
+    password: # set a real password or leave blank if using peer auth
+
+  jpa:
+    hibernate:
+      ddl-auto: update # auto-create/update schema based on entities
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    root: INFO
+    org.hibernate.SQL: DEBUG
+    com.example.identityservice: INFO
